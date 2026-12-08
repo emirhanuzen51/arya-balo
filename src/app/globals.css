@@ -121,3 +121,7 @@ input[type="range"].gold-range::-moz-range-thumb {
     transition-duration: 0.001ms !important;
   }
 }
+
+html { scroll-behavior: smooth; scroll-padding-top: 0px; }
+section[id], [id] { scroll-margin-top: 0px !important; }
+
